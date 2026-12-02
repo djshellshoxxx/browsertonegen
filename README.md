@@ -1,5 +1,11 @@
 # BrowserToneGen
 
+<!-- CDL brand -->
+<a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="src/cdl-mark.svg" alt="Circuit Drift Labs" width="48" height="48"></a>
+
+[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/) · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL_BRANDING.md)
+<!-- /CDL brand -->
+
 A browser multi-tone signal workbench by [Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/). Version **0.2.0-beta.1**.
 
 Live app: https://djshellshoxxx.github.io/browsertonegen/. Deployed and verified. See [final audit](docs/FINAL_AUDIT.md) for test evidence and limits.
